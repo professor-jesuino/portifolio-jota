@@ -1,0 +1,32 @@
+
+:root{
+    --cor-primaria: rgb(12, 164, 202);
+    --cor-secundária: rgba(120, 132, 133, 0.719);
+    --cor-destaque:  rgb(131, 74, 206);
+
+
+}
+
+body{
+    background-color: rgb(197, 196, 194);
+    font-family: Arial, Helvetica, sans-serif;
+    color:black;
+    font-weight: 700;
+
+}
+
+h1, h2, h5{
+    color:var(--cor-secundária);
+    font-weight: 600;
+}
+.lead, .btn-link{
+    background-color: blanchedalmond;
+    color: var(--cor-destaque);
+}
+footer a{
+    color:var(--cor-primaria)
+}
+footer a:{
+    color:var(--cor-destaque)
+}
+
